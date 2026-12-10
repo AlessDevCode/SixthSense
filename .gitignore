@@ -23,8 +23,8 @@ env/
 .mypy_cache/
 
 # Capturas, transcripciones y salidas generadas en tiempo de ejecución
-sixthsense/capturas/
-sixthsense/output/
+capturas/
+output/
 *.sqlite3
 *.db
 
