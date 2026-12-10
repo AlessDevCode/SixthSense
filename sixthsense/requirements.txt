@@ -1,0 +1,20 @@
+# --- Base (siempre) ---
+opencv-python>=4.8
+numpy>=1.24
+pillow>=10            # dibujar el video en la interfaz (Tkinter ya viene con Python; en Linux: sudo apt install python3-tk)
+
+# --- Celular (python app.py --movil IP:PUERTO --pin PIN) ---
+websockets>=12
+
+# --- Exportar la transcripción ---
+python-docx>=1.1      # DOCX
+reportlab>=4          # PDF
+
+# --- OCR: instala UNO (el comando "transcribir captura N en pdf" avisa si falta) ---
+rapidocr-onnxruntime  # ligero, modelos incluidos, sin descargas (recomendado para empezar)
+# easyocr             # mejor con español (tildes y ñ); pesado: instala PyTorch y descarga modelos
+# pytesseract         # requiere además instalar el programa Tesseract y el idioma "spa"
+
+# --- Opcional: voz con el micrófono del laptop (python app.py --voz) ---
+# SpeechRecognition>=3.10
+# PyAudio>=0.2.13

@@ -1,0 +1,46 @@
+# --- General / Sistema operativo / Editores ---
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Python / Escritorio (sixthsense_desk) ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Capturas, transcripciones y salidas generadas en tiempo de ejecución
+sixthsense_desk/capturas/
+sixthsense_desk/output/
+*.sqlite3
+*.db
+
+# --- Flutter / Android (sixthsense_app) ---
+sixthsense_app/.dart_tool/
+sixthsense_app/.flutter-plugins
+sixthsense_app/.flutter-plugins-dependencies
+sixthsense_app/.packages
+sixthsense_app/build/
+sixthsense_app/ios/Pods/
+sixthsense_app/ios/.symlinks/
+sixthsense_app/android/.gradle/
+sixthsense_app/android/local.properties
+sixthsense_app/android/**/GeneratedPluginRegistrant.java
+sixthsense_app/android/**/GeneratedPluginRegistrant.kt
+*.apk
+*.aab
+*.jks
+*.keystore
