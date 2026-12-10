@@ -9,7 +9,7 @@ Thumbs.db
 *.swp
 *.swo
 
-# --- Python / Escritorio (sixthsense_desk) ---
+# --- Python / Escritorio (sixthsense) ---
 __pycache__/
 *.py[cod]
 *$py.class
@@ -23,8 +23,8 @@ env/
 .mypy_cache/
 
 # Capturas, transcripciones y salidas generadas en tiempo de ejecución
-sixthsense_desk/capturas/
-sixthsense_desk/output/
+sixthsense/capturas/
+sixthsense/output/
 *.sqlite3
 *.db
 
